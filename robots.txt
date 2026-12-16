@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://optiwin.kio.run/sitemap.xml

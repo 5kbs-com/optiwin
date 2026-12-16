@@ -1,0 +1,39 @@
+Additional notices for Dear ImGui 1.93.0-docking
+Commit: 4e02e84cbb85d48881388e7090c2dfa1708c02a1
+
+1. Japanese glyph-range data
+
+Source in Dear ImGui: imgui_draw.cpp, ImFontAtlas::GetGlyphRangesJapanese().
+This source provides code-point ranges derived from the following lists:
+
+- Joyo Kanji: Agency for Cultural Affairs, Government of Japan.
+  https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/kanji/
+- Jinmeiyo Kanji: Ministry of Justice, Government of Japan.
+  http://www.moj.go.jp/MINJI/minji86.html
+
+Dear ImGui identifies the source information as available under Creative
+Commons Attribution 4.0 International. The complete license is provided in
+CC-BY-4.0.txt: https://creativecommons.org/licenses/by/4.0/
+
+The source information has been converted into code-point tables/ranges in
+Dear ImGui. Dear ImGui records that the Joyo character U+20B9F is omitted.
+No endorsement by the source agencies is implied.
+
+2. Font decompression helper
+
+Source: imgui_draw.cpp, compressed font data decompression helpers.
+The source identifies the decompression code from stb.h as public domain,
+by Sean Barrett: https://github.com/nothings/stb/blob/master/stb.h
+
+3. Embedded default fonts
+
+ProggyClean: Copyright (c) 2004, 2005 Tristan Grimmer. MIT License.
+The full notice is provided in ProggyClean.txt.
+
+ProggyForever minimal font: Copyright (c) 2026 Disco Hello;
+Copyright (c) 2019,2023 Tristan Grimmer. MIT License.
+The full notice is provided in ProggyForever.txt.
+
+These notices cover material in the Dear ImGui source files compiled by
+OptiWin, including default font code. They do not imply that OptiWin's
+native controls use these fonts or that every helper remains after linking.
