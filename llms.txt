@@ -1,0 +1,32 @@
+# OptiWin
+
+> Clean temporary files, customize Windows and review startup apps with OptiWin. Preview changes, back up settings and choose light or dark mode. Free and portable.
+
+The download page lists the official Windows packages. Release notes describe changes by version.
+
+## Pages
+
+- [Home](https://optiwin.kio.run/)
+- [Download](https://optiwin.kio.run/download/)
+- [Terms of use](https://optiwin.kio.run/terms/)
+- [Privacy policy](https://optiwin.kio.run/privacy/)
+- [License agreement](https://optiwin.kio.run/eula/)
+- [Licenses](https://optiwin.kio.run/licenses/)
+- [Release notes 1.0.2](https://optiwin.kio.run/releases/1.0.2/)
+- [Trang chủ](https://optiwin.kio.run/vi/)
+- [Tải xuống](https://optiwin.kio.run/vi/download/)
+- [Điều khoản](https://optiwin.kio.run/vi/terms/)
+- [Quyền riêng tư](https://optiwin.kio.run/vi/privacy/)
+- [Thỏa thuận cấp phép](https://optiwin.kio.run/vi/eula/)
+- [Giấy phép](https://optiwin.kio.run/vi/licenses/)
+- [Ghi chú phát hành 1.0.2](https://optiwin.kio.run/vi/releases/1.0.2/)
+- [Release notes 1.0.0](https://optiwin.kio.run/releases/1.0.0/)
+- [Ghi chú phát hành 1.0.0](https://optiwin.kio.run/vi/releases/1.0.0/)
+- [Release notes 1.0.1](https://optiwin.kio.run/releases/1.0.1/)
+- [Ghi chú phát hành 1.0.1](https://optiwin.kio.run/vi/releases/1.0.1/)
+
+## Resources
+
+- [Site map](https://optiwin.kio.run/sitemap.xml)
+- [OptiWin page lookup](https://optiwin.kio.run/skills/optiwin-pages/SKILL.md)
+- [5KBS](https://www.5kbs.com/)
